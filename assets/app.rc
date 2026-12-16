@@ -1,0 +1,4 @@
+// FileConverter application icon (hand-authored artwork, see
+// icon/PROVENANCE.txt; regenerate with tools/make-icon.py).
+// The path is relative to this .rc file's location (assets/).
+101 ICON "fileconverter.ico"

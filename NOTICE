@@ -1,0 +1,46 @@
+FileConverter
+Copyright 2026 FileConverter contributors
+
+This product is licensed under the Apache License, Version 2.0
+(see the LICENSE file in this repository). Unless required by
+applicable law or agreed to in writing, software distributed under
+the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES
+OR CONDITIONS OF ANY KIND, either express or implied.
+
+This product includes third-party software. The full license
+texts for all components are collected in the LICENSES file in
+this repository. Principal components and their licenses:
+
+  PDFium 149.0.7809.0 (static prebuilt, pinned in
+    vcpkg-overlays/pdfium)                    BSD-3-Clause
+  resvg 0.51.0 and its Rust crate dependency closure
+    (built from the pinned upstream tag)     Apache-2.0 OR MIT
+    (crates individually MIT/Apache-2.0/BSD/Zlib/Unicode-3.0;
+     see LICENSES appendix)
+  wxWidgets                                  wxWindows Library
+                                               Licence (LGPL with
+                                               static-linking
+                                               exception)
+  FriBidi                                    LGPL-2.1-or-later
+    (statically linked; corresponding sources are available
+     from the pinned vcpkg build reproducible via
+     vcpkg.json / vcpkg-overlays)
+  Tesseract                                  Apache-2.0
+  Leptonica                                  BSD-style (2-clause)
+  HarfBuzz                                   BSD/MIT-style (Old MIT)
+  FreeType                                   FTL (elected; not GPL)
+  zlib                                       zlib License
+  pugixml                                    MIT
+  plus transitive components (libpng, libjpeg-turbo, libwebp,
+  giflib, OpenJPEG, Expat, nanosvg, libarchive, curl, OpenSSL,
+  zstd (BSD-3-Clause elected), lz4, liblzma, Brotli, bzip2,
+  PCRE2) — full texts in LICENSES.
+
+Tesseract English language data (assets/tessdata/eng.traineddata)
+and Apache POI sample fixtures (tests/fixtures/real_sample.doc,
+real_sample.xls) are included under the Apache License 2.0; see
+LICENSES for details.
+
+This NOTICE is for informational purposes only and does not
+modify any license terms. Trademarks belong to their respective
+owners; no endorsement is implied.

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://raw.githubusercontent.com/microsoft/vcpkg/master/scripts/vcpkg.schema.json",
+  "name": "file-converter",
+  "version-string": "0.0.1",
+  "builtin-baseline": "c39b22bc74a36dae0ef11bca5469568f638a789b",
+  "dependencies": [
+    "wxwidgets",
+    "harfbuzz",
+    "fribidi",
+    "tiff",
+    "tesseract",
+    "pdfium",
+    "resvg",
+    "zlib",
+    "freetype",
+    "pugixml"
+  ]
+}

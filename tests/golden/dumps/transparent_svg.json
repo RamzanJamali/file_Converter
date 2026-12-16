@@ -1,0 +1,10 @@
+{
+  "input": "spike\\golden\\transparent.svg",
+  "engine": "MuPDF",
+  "format": "svg",
+  "pageCount": 1,
+  "pages": [
+    {"page": 0, "bound": [0.0000, 0.0000, 200.0000, 200.0000], "width": 200.0000, "height": 200.0000}
+  ],
+  "render150": {"ok": false, "width": 0, "height": 0, "path": ""}
+}

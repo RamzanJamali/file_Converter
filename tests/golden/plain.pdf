@@ -1,0 +1,57 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
+endobj
+2 0 obj
+<< /Type /Catalog /Pages 1 0 R >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<<  /Length 239 >>
+stream
+BT /F2 18 Tf 72 720 Td (Smoke Heading) Tj ET
+BT /F1 11 Tf 72 690 Td (Hello world, plain text fixture 12345.) Tj ET
+BT /F1 11 Tf 1 0 0 rg 72 670 Td (Red words here) Tj 0 0 0 rg ET
+BT /F1 11 Tf 72 650 Td (Second line with cafÈ glyph.) Tj ET
+
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 1 0 R /MediaBox [0 0 612 792] /Contents 5 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> >>
+endobj
+7 0 obj
+<<  /Length 70 >>
+stream
+BT /F1 12 Tf 72 720 Td (Page two body text for golden capture.) Tj ET
+
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 1 0 R /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> >>
+endobj
+9 0 obj
+<< /Title (Spike Golden Plain) /Author (FileConverter Spike) /Subject (Golden capture fixture) /Keywords (pdfium,mupdf,golden) /Creator (spike/make_corpus.py) /Producer (spike stdlib raw PDF writer) >>
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000015 00000 n 
+0000000078 00000 n 
+0000000127 00000 n 
+0000000224 00000 n 
+0000000326 00000 n 
+0000000617 00000 n 
+0000000753 00000 n 
+0000000874 00000 n 
+0000001010 00000 n 
+trailer
+<< /Size 10 /Root 2 0 R /Info 9 0 R >>
+startxref
+1227
+%%EOF

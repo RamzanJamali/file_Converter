@@ -1,0 +1,25 @@
+FileConverter application icon — provenance
+============================================
+
+The artwork in this directory (file-converter.svg and the PNG/ICO
+files generated from it) is original, hand-authored geometric
+shapes (rounded rectangles, a circle, arcs with polygonal
+arrowheads) drawn programmatically as SVG path data for this
+project in 2026. It was created specifically for FileConverter.
+
+The artwork contains no third-party artwork, glyphs, or fonts,
+and no text/letterforms. The text lines on the document sheet
+are abstract rounded rectangles, not rendered characters.
+
+License: the icon artwork is licensed under the project license,
+Apache-2.0 (see the LICENSE file in the repository root), and is
+distributed under the terms of the LICENSES file.
+
+Regeneration: from the repository root, run
+
+    python tools/make-icon.py
+
+which renders assets/icon/file-converter.svg to the PNG sizes in
+the script and assembles assets/fileconverter.ico (plus
+assets/icon/icon-256.png). Rendering backend requirements are
+documented in the script header.

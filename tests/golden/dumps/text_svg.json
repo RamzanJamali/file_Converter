@@ -1,0 +1,10 @@
+{
+  "input": "spike\\golden\\text.svg",
+  "engine": "MuPDF",
+  "format": "svg",
+  "pageCount": 1,
+  "pages": [
+    {"page": 0, "bound": [0.0000, 0.0000, 400.0000, 200.0000], "width": 400.0000, "height": 200.0000}
+  ],
+  "render150": {"ok": true, "width": 834, "height": 417, "path": "spike\\golden\\renders\\text.p150.png"}
+}

@@ -1,0 +1,10 @@
+{
+  "input": "spike\\golden\\gradient-mask.svg",
+  "engine": "MuPDF",
+  "format": "svg",
+  "pageCount": 1,
+  "pages": [
+    {"page": 0, "bound": [0.0000, 0.0000, 300.0000, 200.0000], "width": 300.0000, "height": 200.0000}
+  ],
+  "render150": {"ok": true, "width": 625, "height": 417, "path": "spike\\golden\\renders\\gradient-mask.p150.png"}
+}

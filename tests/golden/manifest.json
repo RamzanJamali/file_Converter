@@ -1,0 +1,288 @@
+{
+  "phase": "1B MuPDF golden capture",
+  "engine": "MuPDF (vcpkg libmupdf from repo build/vcpkg_installed/x64-windows-static)",
+  "dumper": "spike/mupdf-dumper (built with MSVC 19.44, /MT)",
+  "renderDpi": 150,
+  "referenceRenders": [
+    {
+      "name": "renders/gradient-mask.p150.png",
+      "bytes": 863,
+      "sha256": "ee7cfc2881aa5e55e878a5e5803a4aba89c8ab260cfe34d79d37bb95c9b42a15"
+    },
+    {
+      "name": "renders/plain.p150.png",
+      "bytes": 26876,
+      "sha256": "6a9dfb24ecb99c0eb71e9d276e7b821f826cd4ba0c1fe1bc5d1872f70fd31193"
+    },
+    {
+      "name": "renders/rotated.p150.png",
+      "bytes": 30059,
+      "sha256": "e6b8bce4035c7fb4ae61d5a372be8057dfd3b6489ba4464566060bff75c8b77f"
+    },
+    {
+      "name": "renders/text.p150.png",
+      "bytes": 11783,
+      "sha256": "1697d635c714f8fe74602dc2f49888972de6342223eefa6a5335323e18cc2191"
+    }
+  ],
+  "files": [
+    {
+      "name": "cjk.pdf",
+      "bytes": 1616,
+      "sha256": "b9efcc9386e03952bda3d2457556e9b11f0e8c1517c864a8519f262ac725f607",
+      "generator": "spike/make_corpus.py (raw stdlib PDF writer)",
+      "description": "Helvetica + ToUnicode CMap mapping ASCII bytes to CJK codepoints (U+4E2D.. / U+03BB) - extraction fixture, base-14 glyphs are rendered",
+      "dump": "dumps/cjk.json",
+      "pages": 1,
+      "charCounts": [
+        28
+      ],
+      "totalChars": 28,
+      "pageBounds": [
+        [
+          0.0,
+          0.0,
+          612.0,
+          792.0
+        ]
+      ],
+      "imagesPerPage": [
+        0
+      ],
+      "needsPassword": false,
+      "authResult": 0
+    },
+    {
+      "name": "embedded-image.pdf",
+      "bytes": 1238,
+      "sha256": "f552e37458d012ffac23ef6f937e511202281e353d0b6e507dce7dd3457ab14f",
+      "generator": "spike/make_corpus.py (raw stdlib PDF writer)",
+      "description": "8x8 RGB Flate image drawn at 200x200pt + caption text",
+      "dump": "dumps/embedded-image.json",
+      "pages": 1,
+      "charCounts": [
+        21
+      ],
+      "totalChars": 21,
+      "pageBounds": [
+        [
+          0.0,
+          0.0,
+          612.0,
+          792.0
+        ]
+      ],
+      "imagesPerPage": [
+        1
+      ],
+      "needsPassword": false,
+      "authResult": 0
+    },
+    {
+      "name": "encrypted.pdf",
+      "bytes": 2556,
+      "sha256": "30b915cac786a305b76616575a12985ef9eace55d1dd6644ab82902255091aad",
+      "generator": "spike/mupdf-dumper encrypt plain.pdf (MuPDF pdf_save_document, AES-256, user=secret123 owner=owner123; same as tests/pdf_smoke.cpp makeEncryptedPdfFixture)",
+      "description": "encrypted copy of plain.pdf; MuPDF needs_password=1, auth(secret123)=2",
+      "dump": "dumps/encrypted.json",
+      "pages": 2,
+      "charCounts": [
+        93,
+        38
+      ],
+      "totalChars": 131,
+      "pageBounds": [
+        [
+          0.0,
+          0.0,
+          612.0,
+          792.0
+        ],
+        [
+          0.0,
+          0.0,
+          612.0,
+          792.0
+        ]
+      ],
+      "imagesPerPage": [
+        0,
+        0
+      ],
+      "needsPassword": true,
+      "authResult": 2
+    },
+    {
+      "name": "gradient-mask.svg",
+      "bytes": 726,
+      "sha256": "898faf18a116f8da67ec5b4f6d9bcab1f33418cb3e3d00c07613072094ba9f60",
+      "generator": "spike/make_corpus.py",
+      "description": "300x200 SVG: linearGradient fill, radialGradient rect clipped by <mask>, no text",
+      "dump": "dumps/gradient-mask_svg.json",
+      "pages": 1,
+      "svgPageSizePt": [
+        [
+          300.0,
+          200.0
+        ]
+      ]
+    },
+    {
+      "name": "multicolumn.pdf",
+      "bytes": 1140,
+      "sha256": "8a08b6f3bb6172f8eba78cab92ed15d6ad0042a9feda79428edbef24b9b83480",
+      "generator": "spike/make_corpus.py (raw stdlib PDF writer)",
+      "description": "two text columns on one line grid (6 separate BT/ET text objects)",
+      "dump": "dumps/multicolumn.json",
+      "pages": 1,
+      "charCounts": [
+        111
+      ],
+      "totalChars": 111,
+      "pageBounds": [
+        [
+          0.0,
+          0.0,
+          612.0,
+          792.0
+        ]
+      ],
+      "imagesPerPage": [
+        0
+      ],
+      "needsPassword": false,
+      "authResult": 0
+    },
+    {
+      "name": "plain.pdf",
+      "bytes": 1505,
+      "sha256": "f35b7a9bf5b0647d845cf43ad808889f804d8776aa9b8f01047647d83e99586f",
+      "generator": "spike/make_corpus.py (raw stdlib PDF writer)",
+      "description": "2-page plain text; Helvetica-Bold heading, Helvetica body, red word, e-acute (WinAnsi)",
+      "dump": "dumps/plain.json",
+      "pages": 2,
+      "charCounts": [
+        93,
+        38
+      ],
+      "totalChars": 131,
+      "pageBounds": [
+        [
+          0.0,
+          0.0,
+          612.0,
+          792.0
+        ],
+        [
+          0.0,
+          0.0,
+          612.0,
+          792.0
+        ]
+      ],
+      "imagesPerPage": [
+        0,
+        0
+      ],
+      "needsPassword": false,
+      "authResult": 0
+    },
+    {
+      "name": "rotated.pdf",
+      "bytes": 1017,
+      "sha256": "2f4253b6bb83be5c71cb0bcbc4d43509abf56a4c6b6d7c42441db0d357786b6d",
+      "generator": "spike/make_corpus.py (raw stdlib PDF writer)",
+      "description": "45deg-rotated text, 90deg-rotated text, upright reference",
+      "dump": "dumps/rotated.json",
+      "pages": 1,
+      "charCounts": [
+        51
+      ],
+      "totalChars": 51,
+      "pageBounds": [
+        [
+          0.0,
+          0.0,
+          612.0,
+          792.0
+        ]
+      ],
+      "imagesPerPage": [
+        0
+      ],
+      "needsPassword": false,
+      "authResult": 0
+    },
+    {
+      "name": "scanned-image-only.pdf",
+      "bytes": 1024,
+      "sha256": "cec7646535a1953246ceb5ac86cabb0472a0573eb6a77dc385222bb878b28e0a",
+      "generator": "spike/make_corpus.py (raw stdlib PDF writer)",
+      "description": "64x48 RGB checker image filling page, no text (image-only/scanned proxy)",
+      "dump": "dumps/scanned-image-only.json",
+      "pages": 1,
+      "charCounts": [
+        0
+      ],
+      "totalChars": 0,
+      "pageBounds": [
+        [
+          0.0,
+          0.0,
+          612.0,
+          792.0
+        ]
+      ],
+      "imagesPerPage": [
+        1
+      ],
+      "needsPassword": false,
+      "authResult": 0
+    },
+    {
+      "name": "text.svg",
+      "bytes": 419,
+      "sha256": "1d6db72faa997bffdc013585fa3558dcae8cc151f6dd3647160e6d021acf24d3",
+      "generator": "spike/make_corpus.py",
+      "description": "400x200 px/pt SVG with white background rect and two <text> elements (Arial/sans-serif 24px black, 14px #cc0000)",
+      "dump": "dumps/text_svg.json",
+      "pages": 1,
+      "svgPageSizePt": [
+        [
+          400.0,
+          200.0
+        ]
+      ]
+    },
+    {
+      "name": "text.svgz",
+      "bytes": 261,
+      "sha256": "e9956c9bdb62637cdcd8a0a7470db305f41334221631c92f4c41088c44323f6d",
+      "generator": "spike/make_corpus.py",
+      "description": "gzip-compressed copy of text.svg (mtime=0)",
+      "dump": "dumps/text_svgz.json",
+      "pages": 1,
+      "svgPageSizePt": [
+        [
+          400.0,
+          200.0
+        ]
+      ]
+    },
+    {
+      "name": "transparent.svg",
+      "bytes": 325,
+      "sha256": "71f304c7cf6553a4a9464072414e1daedd908a113fbe37ecae281a5185a1b60f",
+      "generator": "spike/make_corpus.py",
+      "description": "200x200 SVG: no background, 50%-opacity orange circle + 75%-opacity black text 'Half'",
+      "dump": "dumps/transparent_svg.json",
+      "pages": 1,
+      "svgPageSizePt": [
+        [
+          200.0,
+          200.0
+        ]
+      ]
+    }
+  ]
+}

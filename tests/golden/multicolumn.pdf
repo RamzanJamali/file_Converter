@@ -1,0 +1,43 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+2 0 obj
+<< /Type /Catalog /Pages 1 0 R >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<<  /Length 306 >>
+stream
+BT /F1 11 Tf 50 700 Td (Left column line 1) Tj ET
+BT /F1 11 Tf 320 700 Td (Right column line 1) Tj ET
+BT /F1 11 Tf 50 670 Td (Left column line 2) Tj ET
+BT /F1 11 Tf 320 670 Td (Right column line 2) Tj ET
+BT /F1 11 Tf 50 640 Td (Left column line 3) Tj ET
+BT /F1 11 Tf 320 640 Td (Right column line 3) Tj ET
+
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 1 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 3 0 R >> >> >>
+endobj
+6 0 obj
+<< /Title (Spike Golden MultiColumn) /Author (FileConverter Spike) /Subject (Golden capture fixture) /Keywords (pdfium,mupdf,golden) /Creator (spike/make_corpus.py) /Producer (spike stdlib raw PDF writer) >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000015 00000 n 
+0000000072 00000 n 
+0000000121 00000 n 
+0000000218 00000 n 
+0000000576 00000 n 
+0000000702 00000 n 
+trailer
+<< /Size 7 /Root 2 0 R /Info 6 0 R >>
+startxref
+925
+%%EOF

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- FileConverter icon: original hand-authored geometric artwork (see PROVENANCE.txt). -->
+  <rect x="8" y="8" width="240" height="240" rx="52" fill="#2563EB"/>
+  <path d="M70 34 H166 V166 Q166 176 156 176 H70 Q60 176 60 166 V44 Q60 34 70 34 Z" fill="#FFFFFF"/>
+  <polygon points="146,34 166,54 146,54" fill="#BFDBFE"/>
+  <path d="M146 34 L166 54" stroke="#93C5FD" stroke-width="3" fill="none"/>
+  <rect x="76" y="76" width="72" height="10" rx="5" fill="#94A3B8"/>
+  <rect x="76" y="96" width="56" height="10" rx="5" fill="#94A3B8"/>
+  <rect x="76" y="116" width="40" height="10" rx="5" fill="#94A3B8"/>
+  <circle cx="172" cy="172" r="48" fill="#FFFFFF"/>
+  <path d="M143.8 161.7 A30 30 0 0 1 200.2 161.7" stroke="#F59E0B" stroke-width="17" stroke-linecap="round" fill="none"/>
+  <path d="M200.2 182.3 A30 30 0 0 1 143.8 182.3" stroke="#F59E0B" stroke-width="17" stroke-linecap="round" fill="none"/>
+  <polygon points="204.6,174.0 185.9,160.5 210.4,151.7" fill="#F59E0B"/>
+  <polygon points="139.4,170.0 158.1,183.5 133.6,192.3" fill="#F59E0B"/>
+</svg>

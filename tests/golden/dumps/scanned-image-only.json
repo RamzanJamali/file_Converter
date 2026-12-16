@@ -1,0 +1,32 @@
+{
+  "input": "spike\\golden\\scanned-image-only.pdf",
+  "engine": "MuPDF",
+  "format": "PDF 1.4",
+  "needsPassword": false,
+  "authResult": 0,
+  "metadata": {
+    "title": "Spike Golden Scanned Image Only",
+    "author": "FileConverter Spike",
+    "subject": "Golden capture fixture",
+    "keywords": "pdfium,mupdf,golden",
+    "creator": "spike/make_corpus.py",
+    "producer": "spike stdlib raw PDF writer"
+  },
+  "pageCount": 1,
+  "pages": [
+    {
+      "page": 0,
+      "bound": [0.0000, 0.0000, 612.0000, 792.0000],
+      "width": 612.0000,
+      "height": 792.0000,
+      "chars": [
+
+      ],
+      "charCount": 0,
+      "images": [
+        {"bbox": [0.0000, 0.0000, 612.0000, 792.0000], "pixW": 64, "pixH": 48, "pngBytes": 199, "decoded": true}
+      ]
+    }
+  ],
+  "render150": {"ok": false, "width": 0, "height": 0, "path": ""}
+}

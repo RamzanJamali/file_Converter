@@ -1,0 +1,5 @@
+// Phase 3E1a: embedded Tesseract language data. Referenced by
+// TesseractEngine.cpp via FindResourceA(nullptr, MAKEINTRESOURCEA(1001),
+// RT_RCDATA) and extracted to <temp>/fileconverter_ocr/tessdata/.
+// The path is relative to this .rc file's location (assets/).
+1001 RCDATA "tessdata/eng.traineddata"
